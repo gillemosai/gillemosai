@@ -45,6 +45,8 @@ Stack que uso nos projetos: **React, TypeScript, Vite, Supabase, PWA**, Excel/VB
 
 | Projeto | O que faz | Links |
 |---|---|---|
+| 🎥 **[obs-studio-flow](https://github.com/gillemosai/obs-studio-flow)** | Plugin para o OBS com câmera animada (círculo, quadrado, retângulo), zoom suave onde está o mouse e fundo tecnológico, no **Windows e no Linux** | [Ver no GitHub](https://github.com/gillemosai/obs-studio-flow) |
+| 🖥️ **[gil-desk-kit](https://github.com/gillemosai/gil-desk-kit)** | App com interruptores para deixar o Linux GNOME com visual estilo Mac e atalhos para 3 tipos de captura de tela | [Ver no GitHub](https://github.com/gillemosai/gil-desk-kit) |
 | ⌨️ **[dell-g15-keyboard-backlight-solution](https://github.com/gillemosai/dell-g15-keyboard-backlight-solution)** | Acende e muda a cor do teclado do Dell G15 no **Windows e no Linux**, sem depender do Alienware Command Center | [Baixar o .exe](https://github.com/gillemosai/dell-g15-keyboard-backlight-solution/releases/latest) |
 | 🖱️ **[gillemosai-cursor-themes](https://github.com/gillemosai/gillemosai-cursor-themes)** | Temas de cursor grandes para Linux (a partir de 72 px), feitos para tutoriais e lives | [Ver no GitHub](https://github.com/gillemosai/gillemosai-cursor-themes) |
 | 📊 **[Análise de dados e planilhas](https://github.com/gillemosai/analise_de_dados)** | Dashboards em Excel com macros VBA, tabelas dinâmicas e controle financeiro (projetos de estudo DIO/Santander) | [Ver projetos](https://github.com/gillemosai/analise_de_dados) |
@@ -63,4 +65,4 @@ Disponível para projetos freelance, parcerias com agências e trabalho remoto n
 
 ## 🌍 English
 
-I'm **Gil Lemos**, from Brazil. I build web apps, PWAs and automations with a defined scope, combining 10+ years of graphic design, UX (Google certified) and web development. Portfolio apps include Finanza (personal finance), 5Task (productivity), BarberTalk (barbershop scheduling) and OdontoCau (dental clinic management). Open source: a Dell G15 keyboard-backlight fix and large Linux cursor themes. Reach out via [gillemosai.com](https://gillemosai.com).
+I'm **Gil Lemos**, from Brazil. I build web apps, PWAs and automations with a defined scope, combining 10+ years of graphic design, UX (Google certified) and web development. Portfolio apps include Finanza (personal finance), 5Task (productivity), BarberTalk (barbershop scheduling) and OdontoCau (dental clinic management). Open source: Studio Flow (animated camera and mouse zoom for OBS), Gil Desk Kit (Mac-style look for GNOME), a Dell G15 keyboard-backlight fix and large Linux cursor themes. Reach out via [gillemosai.com](https://gillemosai.com).
