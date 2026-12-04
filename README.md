@@ -1,20 +1,22 @@
 <p align="center">
-  <img src="assets/banner.jpg" alt="Gil Lemos, AI Developer — Pessoas + Tecnologia + Resultados" width="100%">
+  <a href="https://gillemosai.com"><img src="assets/banner-dev-design.jpg" alt="Gil Lemos, Dev &amp; Design: apps, sistemas web, landing pages, automações e design" width="100%"></a>
 </p>
 
 <h1 align="center">Oi, eu sou o Gil Lemos 👋</h1>
+<h3 align="center">Desenvolvedor Web &amp; Designer UX/UI</h3>
 
 <p align="center">
-  <b>Desenvolvo apps, sistemas web e automações com escopo definido, unindo design, UX e desenvolvimento assistido por IA.</b><br>
+  <b>Desenvolvo apps, sistemas web, landing pages e automações com escopo definido, unindo mais de 10 anos de design, UX e desenvolvimento.</b><br>
   <sub>Apps e Sistemas Web · UX/UI e Design Gráfico · Automação e Dados · Vitória da Conquista (BA)</sub>
 </p>
 
 <p align="center">
-  <a href="https://gillemosai.com"><img src="https://img.shields.io/badge/Site-gillemosai.com-6D28D9" alt="Site"></a>
-  <a href="https://www.linkedin.com/in/gillemosai/"><img src="https://img.shields.io/badge/LinkedIn-gillemosai-0A66C2&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://www.behance.net/gillemosai"><img src="https://img.shields.io/badge/Behance-gillemosai-1769FF&logo=behance&logoColor=white" alt="Behance"></a>
-  <a href="https://www.youtube.com/@gillemosai"><img src="https://img.shields.io/badge/YouTube-@gillemosai-FF0000&logo=youtube&logoColor=white" alt="YouTube"></a>
-  <a href="https://www.instagram.com/gillemosai/"><img src="https://img.shields.io/badge/Instagram-@gillemosai-E4405F&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://gillemosai.com"><img src="https://img.shields.io/badge/Site-gillemosai.com-E2561E" alt="Site"></a>
+  <a href="https://www.linkedin.com/in/gillemosai/"><img src="https://img.shields.io/badge/LinkedIn-gillemosai-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.behance.net/gillemosai"><img src="https://img.shields.io/badge/Behance-gillemosai-1769FF?logo=behance&logoColor=white" alt="Behance"></a>
+  <a href="https://www.youtube.com/@gillemosai"><img src="https://img.shields.io/badge/YouTube-@gillemosai-FF0000?logo=youtube&logoColor=white" alt="YouTube"></a>
+  <a href="https://www.instagram.com/gillemosai/"><img src="https://img.shields.io/badge/Instagram-@gillemosai-E4405F?logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://wa.me/5573998317242"><img src="https://img.shields.io/badge/WhatsApp-(73)%2099831--7242-25D366?logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
 </p>
 
 <p align="center">© 2026 <b>Gil Lemos</b> · <a href="https://gillemosai.com">gillemosai.com</a></p>
@@ -57,8 +59,8 @@ Marketing · Pós-graduação em IA para Negócios · Certificado Google UX Desi
 
 ## 📩 Vamos conversar
 
-Disponível para projetos freelance, parcerias com agências e trabalho remoto no período noturno. Me conte o problema que você quer resolver e eu respondo com uma proposta de escopo, prazo e investimento: [gillemosai.com](https://gillemosai.com) · [LinkedIn](https://www.linkedin.com/in/gillemosai/).
+Disponível para projetos freelance, parcerias com agências e trabalho remoto no período noturno. Me conte o problema que você quer resolver e eu respondo com uma proposta de escopo, prazo e investimento: [gillemosai.com](https://gillemosai.com) · [WhatsApp](https://wa.me/5573998317242) · [LinkedIn](https://www.linkedin.com/in/gillemosai/) · comercial@gillemosai.com
 
 ## 🌍 English
 
-I'm **Gil Lemos**, from Brazil. I build web apps, PWAs and automations with a defined scope, combining 10+ years of graphic design, UX (Google certified) and AI-assisted development. Portfolio apps include Finanza (personal finance), 5Task (productivity), BarberTalk (barbershop scheduling) and OdontoCau (dental clinic management). Open source: a Dell G15 keyboard-backlight fix and large Linux cursor themes. Reach out via [gillemosai.com](https://gillemosai.com).
+I'm **Gil Lemos**, from Brazil. I build web apps, PWAs and automations with a defined scope, combining 10+ years of graphic design, UX (Google certified) and web development. Portfolio apps include Finanza (personal finance), 5Task (productivity), BarberTalk (barbershop scheduling) and OdontoCau (dental clinic management). Open source: a Dell G15 keyboard-backlight fix and large Linux cursor themes. Reach out via [gillemosai.com](https://gillemosai.com).
