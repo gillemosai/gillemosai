@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Oi, eu sou o Gil Lemos 👋</h1>
-<h3 align="center">Desenvolvedor Web &amp; Designer UX/UI</h3>
+<h3 align="center">Apps, sistemas e automações com IA · Designer UX/UI</h3>
 
 <p align="center">
   <b>Desenvolvo apps, sistemas web, landing pages e automações com escopo definido, unindo mais de 10 anos de design, UX e desenvolvimento.</b><br>
@@ -30,7 +30,22 @@
 - ⚙️ **Automação e dados:** planilhas, macros em Excel/VBA e dashboards para reduzir tarefas repetitivas
 - 🎨 **UX/UI e design gráfico:** interfaces, protótipos, identidade visual e materiais digitais (+10 anos em design)
 
-Stack que uso nos projetos: **React, TypeScript, Vite, Supabase, PWA**, Excel/VBA e ferramentas de desenvolvimento com IA. Sigo estudando programação (Python e análise de dados).
+**Stack que uso nos projetos:**
+
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white" alt="Vite">
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white" alt="Supabase">
+  <img src="https://img.shields.io/badge/PWA-5A0FC8?logo=pwa&logoColor=white" alt="PWA">
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Lua-2C2D72?logo=lua&logoColor=white" alt="Lua">
+  <img src="https://img.shields.io/badge/Excel_VBA-217346?logo=microsoftexcel&logoColor=white" alt="Excel e VBA">
+  <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white" alt="Figma">
+</p>
+
+Uso ferramentas de desenvolvimento com IA no dia a dia e sigo estudando Python e análise de dados.
 
 ## 📱 Apps do portfólio
 
@@ -39,21 +54,38 @@ Stack que uso nos projetos: **React, TypeScript, Vite, Supabase, PWA**, Excel/VB
 | 💰 **Finanza** | Organização financeira pessoal (PWA) · produto próprio | [Testar ao vivo](https://gillemosai.com/apps/finanza/) · código privado |
 | 🧠 **[5Task](https://github.com/gillemosai/5taskProcrastinacaoZero)** | Produtividade anti-procrastinação, limite de 5 tarefas ativas (PWA) · produto próprio | [Testar agora](https://5task-procrastinacao-zero.vercel.app/) |
 | 💈 **BarberTalk** | Agendamento e gestão para barbearias | Código privado · demonstração sob solicitação |
-| 🦷 **OdontoCau** | Gestão de clínicas odontológicas | Código privado · demonstração sob solicitação |
+| 🦷 **OdontoCau** | Gestão de clínicas odontológicas, em uso numa clínica real | Código privado · demonstração sob solicitação |
 
 ## 🧪 Projetos abertos
 
-| Projeto | O que faz | Links |
-|---|---|---|
-| 🎥 **[obs-studio-flow](https://github.com/gillemosai/obs-studio-flow)** | Plugin para o OBS com câmera animada (círculo, quadrado, retângulo), zoom suave onde está o mouse e fundo tecnológico, no **Windows e no Linux** | [Ver no GitHub](https://github.com/gillemosai/obs-studio-flow) |
-| 🖥️ **[gil-desk-kit](https://github.com/gillemosai/gil-desk-kit)** | App com interruptores para deixar o Linux GNOME com visual estilo Mac e atalhos para 3 tipos de captura de tela | [Ver no GitHub](https://github.com/gillemosai/gil-desk-kit) |
-| ⌨️ **[dell-g15-keyboard-backlight-solution](https://github.com/gillemosai/dell-g15-keyboard-backlight-solution)** | Acende e muda a cor do teclado do Dell G15 no **Windows e no Linux**, sem depender do Alienware Command Center | [Baixar o .exe](https://github.com/gillemosai/dell-g15-keyboard-backlight-solution/releases/latest) |
-| 🖱️ **[gillemosai-cursor-themes](https://github.com/gillemosai/gillemosai-cursor-themes)** | Temas de cursor grandes para Linux (a partir de 72 px), feitos para tutoriais e lives | [Ver no GitHub](https://github.com/gillemosai/gillemosai-cursor-themes) |
-| 📊 **[Análise de dados e planilhas](https://github.com/gillemosai/analise_de_dados)** | Dashboards em Excel com macros VBA, tabelas dinâmicas e controle financeiro (projetos de estudo DIO/Santander) | [Ver projetos](https://github.com/gillemosai/analise_de_dados) |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gillemosai/obs-studio-flow"><img src="https://raw.githubusercontent.com/gillemosai/obs-studio-flow/main/docs/demo-layouts.gif" alt="Studio Flow: câmera deslizando entre layouts no OBS"></a>
+      <h3>🎥 <a href="https://github.com/gillemosai/obs-studio-flow">Studio Flow para OBS</a></h3>
+      Câmera que desliza entre layouts, formato círculo, quadrado ou retângulo, zoom que segue o mouse e fundo trocado com IA. Tudo no teclado numérico. <b>Windows e Linux.</b>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gillemosai/dell-g15-keyboard-backlight-solution"><img src="https://raw.githubusercontent.com/gillemosai/dell-g15-keyboard-backlight-solution/main/docs/demo.gif" alt="Teclado do Dell G15 mudando de cor"></a>
+      <h3>⌨️ <a href="https://github.com/gillemosai/dell-g15-keyboard-backlight-solution">Luz do teclado do Dell G15</a></h3>
+      Acende e muda a cor do teclado do Dell G15 no <b>Windows e no Linux</b>, sem depender do Alienware Command Center. <a href="https://github.com/gillemosai/dell-g15-keyboard-backlight-solution/releases/latest">Baixar</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gillemosai/gillemosai-cursor-themes"><img src="https://raw.githubusercontent.com/gillemosai/gillemosai-cursor-themes/main/docs/resumo-behance.png" alt="Cinco temas de cursor grandes: Base, Pixel8, Galaxy, Hologram e Ninja"></a>
+      <h3>🖱️ <a href="https://github.com/gillemosai/gillemosai-cursor-themes">Cursores grandes para tutoriais</a></h3>
+      5 temas originais e 10 variantes, com 72 px (3x o tamanho comum), feitos para gravações e lives. Linux e Windows.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gillemosai/gil-desk-kit"><img src="https://raw.githubusercontent.com/gillemosai/gil-desk-kit/main/docs/screenshot.png" alt="Janela do Gil Desk Kit com interruptores" height="320"></a>
+      <h3>🖥️ <a href="https://github.com/gillemosai/gil-desk-kit">Gil Desk Kit</a></h3>
+      Interruptores para deixar o Linux GNOME com visual estilo Mac (dock 3D, tema, cursor) e 3 tipos de captura de tela com atalhos. Volta ao original com um clique.
+    </td>
+  </tr>
+</table>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/gillemosai/dell-g15-keyboard-backlight-solution/main/docs/demo.gif" alt="Teclado do Dell G15 mudando de cor" width="480">
-</p>
+Também: 📊 [Análise de dados e planilhas](https://github.com/gillemosai/analise_de_dados), com dashboards em Excel, macros VBA e tabelas dinâmicas (projetos de estudo DIO/Santander).
 
 ## 🎓 Formação
 
