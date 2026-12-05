@@ -49,12 +49,16 @@ Uso ferramentas de desenvolvimento com IA no dia a dia e sigo estudando Python e
 
 ## 📱 Apps do portfólio
 
-| Projeto | O que faz | Código / demonstração |
+| Projeto | O que faz | Conheça / teste |
 |---|---|---|
-| 💰 **Finanza** | Organização financeira pessoal (PWA) · produto próprio | [Testar ao vivo](https://gillemosai.com/apps/finanza/) · código privado |
-| 🧠 **[5Task](https://github.com/gillemosai/5taskProcrastinacaoZero)** | Produtividade anti-procrastinação, limite de 5 tarefas ativas (PWA) · produto próprio | [Testar agora](https://5task-procrastinacao-zero.vercel.app/) |
-| 💈 **BarberTalk** | Agendamento e gestão para barbearias | Código privado · demonstração sob solicitação |
-| 🦷 **OdontoCau** | Gestão de clínicas odontológicas, em uso numa clínica real | Código privado · demonstração sob solicitação |
+| 💰 **[Finanza](https://gillemosai.com/apps/finanza/planos/)** | Organização financeira pessoal (PWA) · produto próprio | [Página do app](https://gillemosai.com/apps/finanza/planos/) · [Testar ao vivo](https://gillemosai.com/apps/finanza/) |
+| 🧠 **[5Task](https://gillemosai.com/apps/5task/)** | Produtividade anti-procrastinação, limite de 5 tarefas ativas (PWA) · produto próprio | [Página do app](https://gillemosai.com/apps/5task/) · [Testar agora](https://5task-procrastinacao-zero.vercel.app/) · [Código](https://github.com/gillemosai/5taskProcrastinacaoZero) |
+| 💈 **[BarberTalk](https://barbertalk.app/)** | Agendamento e gestão para barbearias | [barbertalk.app](https://barbertalk.app/) |
+| 🦷 **[OdontoCau](https://gillemosai.com/apps/clinicalcare/)** | Gestão de clínicas odontológicas, em uso numa clínica real | [Página do app](https://gillemosai.com/apps/clinicalcare/) |
+| 📊 **[Análise de Dados](https://gillemosai.com/apps/planilhas-dados/)** | Planilhas, automações e dashboards sob medida | [Página do serviço](https://gillemosai.com/apps/planilhas-dados/) |
+| ⚖️ **[Automatização Jurídica](https://gillemosai.com/ia-advocacia/)** | IA e automação para escritórios de advocacia | [Página do serviço](https://gillemosai.com/ia-advocacia/) |
+
+<sub>Todos os apps em [gillemosai.com/apps](https://gillemosai.com/apps/). Código dos produtos comerciais é privado.</sub>
 
 ## 🧪 Projetos abertos
 
